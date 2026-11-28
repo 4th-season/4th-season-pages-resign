@@ -1,0 +1,85 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "TULIP-SYMBOL",
+  "slug": "tulip-symbol",
+  "parent_map": "resign/flowers",
+  "cover": "assets/resign/revisions/tulip-symbol/RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001/cover.webp",
+  "marker": "RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001",
+  "job_id": "RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001",
+  "source_repo": "4th-season/4th-season-pages-resign",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "4105ece1685c06a46fd2e517d1f1bacc0d8ac665",
+    "registry_snapshot_sha_for_audit": "0678d24140d688bb9117182f3d437fef149dfca4",
+    "locked": {
+      "article_id": "TULIP-SYMBOL",
+      "canonical_path": "/tulip-symbol",
+      "physical_path": "tulip-symbol.html",
+      "parent_map": "resign/flowers"
+    }
+  },
+  "content": {
+    "html": "revisions/tulip-symbol/RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001.html",
+    "html_sha256": "537dfce95a0902c0f04eb3937f54d96669200c8edb98945f548a16ed600411af",
+    "h1": "튤립 꽃말과 상징 — 사랑과 명예, 풍요의 이미지는 어떻게 만들어졌나",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/resign/revisions/tulip-symbol/RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001/cover.webp",
+        "sha256": "8d34433f1dbf2ec28db0f13a4ccd0a7d4c4840a2744a519d2dd9c49126217342",
+        "bytes": 45730
+      },
+      {
+        "path": "assets/resign/revisions/tulip-symbol/RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001/tulip-symbol-01.webp",
+        "sha256": "d5d3085649f7ec1637248d4565a2ebfa66e19bf783020fac473613775a03776f",
+        "bytes": 78428
+      },
+      {
+        "path": "assets/resign/revisions/tulip-symbol/RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001/tulip-symbol-02.webp",
+        "sha256": "b614edc31614e7dc4e00298cc0cff90ce198f35fdc078898814460c307d8a8d6",
+        "bytes": 92594
+      },
+      {
+        "path": "assets/resign/revisions/tulip-symbol/RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001/tulip-symbol-03.webp",
+        "sha256": "ba9ac47d78e777f6e08966551c4b3e46221957e174d794321df4eb4952792989",
+        "bytes": 55228
+      },
+      {
+        "path": "assets/resign/revisions/tulip-symbol/RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001/tulip-symbol-04.webp",
+        "sha256": "5a3a012ae593f7263c55323d2236871b24bcdea710931a7c3517be00718f35bb",
+        "bytes": 72476
+      },
+      {
+        "path": "assets/resign/revisions/tulip-symbol/RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001/tulip-symbol-05.webp",
+        "sha256": "852f6151fe40bf90a207cb61d99a92fdbe47dfac527e47ed404fb28e35caab7f",
+        "bytes": 56870
+      },
+      {
+        "path": "assets/resign/revisions/tulip-symbol/RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001/tulip-symbol-06.webp",
+        "sha256": "1a5f63986210236a0023e59ea27879a3115da3fcf587de37fc81db2648cd75c0",
+        "bytes": 101198
+      },
+      {
+        "path": "assets/resign/revisions/tulip-symbol/RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001/tulip-symbol-07.webp",
+        "sha256": "967ee63b50136583f647043c3b5d36f8d8228e45431a8dd3a2cf1b25595fe274",
+        "bytes": 84272
+      },
+      {
+        "path": "assets/resign/revisions/tulip-symbol/RESIGN-TULIP-SYMBOL-PUBLIC15-V2-20261128-001/tulip-symbol-08.webp",
+        "sha256": "0901709a1804efc8f425d43c5f63bfe0a5d52439d2bcdb181e1dcfbddd52d3f6",
+        "bytes": 56720
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
