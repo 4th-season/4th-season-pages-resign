@@ -1,0 +1,85 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "WASHING-RITUAL-SYMBOL",
+  "slug": "washing-ritual-symbol",
+  "parent_map": "resign/customs-origins",
+  "cover": "assets/resign/revisions/washing-ritual-symbol/RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001/cover.webp",
+  "marker": "RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001",
+  "job_id": "RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001",
+  "source_repo": "4th-season/4th-season-pages-resign",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "f2f652c5700fd357a9d0ac4116928b642617ad23",
+    "registry_snapshot_sha_for_audit": "0678d24140d688bb9117182f3d437fef149dfca4",
+    "locked": {
+      "article_id": "WASHING-RITUAL-SYMBOL",
+      "canonical_path": "/washing-ritual-symbol",
+      "physical_path": "washing-ritual-symbol.html",
+      "parent_map": "resign/customs-origins"
+    }
+  },
+  "content": {
+    "html": "revisions/washing-ritual-symbol/RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001.html",
+    "html_sha256": "9ffe2d829ea484c97a100768f70dc748147553d7ebd8a047bf08d4565d7a42b9",
+    "h1": "씻기의 상징 — 물로 씻는 행위는 왜 정화와 새 출발이 되었나",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/resign/revisions/washing-ritual-symbol/RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001/washing-ritual-symbol-01.webp",
+        "sha256": "8a12961de161835920bcc3e5b5fe0c4176535f082901945dd5088e0a11cf1d88",
+        "bytes": 72648
+      },
+      {
+        "path": "assets/resign/revisions/washing-ritual-symbol/RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001/washing-ritual-symbol-02.webp",
+        "sha256": "8ee2ab3c45216ba96e81089c5ec46edde18dbfcc8de3d96259b8fae17d324970",
+        "bytes": 61662
+      },
+      {
+        "path": "assets/resign/revisions/washing-ritual-symbol/RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001/washing-ritual-symbol-03.webp",
+        "sha256": "019c0b38e031f94c5d5b892c35961d85c2a3779e4e766c11c5203a56743cbb09",
+        "bytes": 51810
+      },
+      {
+        "path": "assets/resign/revisions/washing-ritual-symbol/RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001/washing-ritual-symbol-04.webp",
+        "sha256": "5f4134f8c10e2cb7786ede10e10fbab50b6f2571275b69fb81f1210a2b758d71",
+        "bytes": 46638
+      },
+      {
+        "path": "assets/resign/revisions/washing-ritual-symbol/RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001/washing-ritual-symbol-05.webp",
+        "sha256": "3605fccb0d275cc0613fd801cb711e2c79a601b2e8ec676c990c749b3f5398f4",
+        "bytes": 63278
+      },
+      {
+        "path": "assets/resign/revisions/washing-ritual-symbol/RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001/washing-ritual-symbol-06.webp",
+        "sha256": "e70e81d38b21b5ab6f1c6c07b492d219e06509d8dc58a27f3ad0c1bcbc2ec9a2",
+        "bytes": 51548
+      },
+      {
+        "path": "assets/resign/revisions/washing-ritual-symbol/RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001/washing-ritual-symbol-07.webp",
+        "sha256": "52e6b24e0ea5ab8335350720fd203f7804f6b9b289eb41864550b17d540b4b7b",
+        "bytes": 36616
+      },
+      {
+        "path": "assets/resign/revisions/washing-ritual-symbol/RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001/washing-ritual-symbol-08.webp",
+        "sha256": "16bc5de85441c0b6ccdf2d8f09ec52f1e5cbbd747b0623a96f2c9a670162efef",
+        "bytes": 45156
+      },
+      {
+        "path": "assets/resign/revisions/washing-ritual-symbol/RESIGN-WASHING-RITUAL-SYMBOL-PUBLIC15-V2-20261129-001/cover.webp",
+        "sha256": "0c06af99fb85209b1542144a93d768ba41d8f27d78df14722e7afc3e77504603",
+        "bytes": 48854
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
