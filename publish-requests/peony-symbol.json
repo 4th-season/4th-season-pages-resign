@@ -1,0 +1,85 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "PEONY-SYMBOL",
+  "slug": "peony-symbol",
+  "parent_map": "resign/flowers",
+  "cover": "assets/resign/revisions/peony-symbol/RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001/cover.webp",
+  "marker": "RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001",
+  "job_id": "RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001",
+  "source_repo": "4th-season/4th-season-pages-resign",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "c6ef82e8d3be7a6dd0006189f54ecaabd53e2b7a",
+    "registry_snapshot_sha_for_audit": "0678d24140d688bb9117182f3d437fef149dfca4",
+    "locked": {
+      "article_id": "PEONY-SYMBOL",
+      "canonical_path": "/peony-symbol",
+      "physical_path": "peony-symbol.html",
+      "parent_map": "resign/flowers"
+    }
+  },
+  "content": {
+    "html": "revisions/peony-symbol/RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001.html",
+    "html_sha256": "94f8385fd12075b8394cd64d677041ec73b65c45b17b7784cb36e24a52bc7781",
+    "h1": "작약 꽃말과 상징 — 부귀와 명예, 혼례의 이미지는 어떻게 형성됐나",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/resign/revisions/peony-symbol/RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001/cover.webp",
+        "sha256": "b3fed187e4b251b1cce3c9aa2ea67a8e245c81754fdd6ad4727f4adff3f07d2d",
+        "bytes": 88596
+      },
+      {
+        "path": "assets/resign/revisions/peony-symbol/RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001/peony-01.webp",
+        "sha256": "6d143ae8796b378cf59ef5eb89409c51ac08e9b34380b13066b647abbc275a68",
+        "bytes": 117252
+      },
+      {
+        "path": "assets/resign/revisions/peony-symbol/RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001/peony-02.webp",
+        "sha256": "7dcd671c26c356013341ffc04dcf54563ea2844130d382374058da40ab15b4cc",
+        "bytes": 59024
+      },
+      {
+        "path": "assets/resign/revisions/peony-symbol/RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001/peony-03.webp",
+        "sha256": "21e3ba72d1c004c6ffd966fee393b299fbe107702e1dce1f6a81b2ed17821429",
+        "bytes": 94024
+      },
+      {
+        "path": "assets/resign/revisions/peony-symbol/RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001/peony-04.webp",
+        "sha256": "f90494cc2bd529d19c16fe7d81b333d4651ef6e9a10581bc82ff83aff48bf526",
+        "bytes": 62438
+      },
+      {
+        "path": "assets/resign/revisions/peony-symbol/RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001/peony-05.webp",
+        "sha256": "75f480dbac1aa94e297979eab3a7ed1e9da4efe4411284746385f907a856961a",
+        "bytes": 86942
+      },
+      {
+        "path": "assets/resign/revisions/peony-symbol/RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001/peony-06.webp",
+        "sha256": "7f3ebfc4facaa96eef23ae9ad5b8956709d83fd337f6132ba78d246147403e82",
+        "bytes": 70466
+      },
+      {
+        "path": "assets/resign/revisions/peony-symbol/RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001/peony-07.webp",
+        "sha256": "611bb3d83ad6f716f69f13f5812fef8543c04a72f842570df3a6956a7b038c6f",
+        "bytes": 52240
+      },
+      {
+        "path": "assets/resign/revisions/peony-symbol/RESIGN-PEONY-SYMBOL-PUBLIC15-V2-20261129-001/peony-08.webp",
+        "sha256": "9b3da3e9c7bcae5703f241870f828d7111e30ebccd0de5f1cdc194ecc186276b",
+        "bytes": 82286
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
